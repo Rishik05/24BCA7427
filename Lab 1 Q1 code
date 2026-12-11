@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Webpage</title>
+</head>
+<body>
+    <h1>My First Webpage</h1>
+    <pre>
+	Hello! My name is Rishik Kappa.
+	I am a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning at VIT-AP University.
+	I am passionate about technology, programming and learning new things.
+	I also enjoy exploring new places and experiences.</pre>
+    <hr>
+    <h2>My Favourite Image</h2>
+    <img src="https://cdn.britannica.com/97/289697-050-9A3FE7AF/Lionel-Messi-10-Argentina-Celebrates-FIFA-World-Cup-2026-Group-J-Argentina-Algeria-Kansas-City-Stadium.jpg"
+         alt="My Favourite Image"
+         width="130"
+	 height="500">
+    <hr>
+    <h3>My Favourite Subjects</h3>
+    <ol>
+        <li>Artificial Intelligence</li>
+        <li>Machine Learning</li>
+        <li>Data Structures and Algorithms</li>
+    </ol>
+    <hr>
+    <h3>My Hobbies</h3>
+    <ul>
+        <li>Reading and Writing</li>
+        <li>Gaming</li>
+        <li>Playing and Watching Football</li>
+    </ul>
+    <hr>
+    <h2>Explore the Web</h2>
+    <a href="https://www.google.com" target="_blank">
+        Visit Google
+    </a>
+</body>
+</html>
